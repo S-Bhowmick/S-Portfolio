@@ -32,9 +32,9 @@ Projects are added progressively with detailed documentation.
 - AI-assisted productivity
 - Git & GitHub collaboration
 
+## 🔹 Contact
+
+- LinkedIn: https://www.linkedin.com/in/surjya-bhowmick-363373238/
+- Email: bhowmickneeds@gmail.com
 ---
 
-## 🔹 Contact
-Email: bhowmickneeds@gmail.com
-- LinkedIn: https://linkedin.com/in/your-link
-- Email: your@email.com
